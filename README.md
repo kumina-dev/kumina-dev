@@ -1,49 +1,43 @@
 # Hi, I'm Ville 👋
 
-I'm a software developer based in Finland, focused on building reliable, usable, and maintainable software.
+I build my own software in my free time, mostly things I want to use every day myself: a web browser, a desktop shell for Windows, a messaging app for my friends and a city-builder game.
 
-My work spans full-stack web development, mobile applications, backend systems, and Linux desktop environments. I enjoy turning ideas into working products, with particular attention to software architecture, usability, and privacy.
+I live in Tampere, Finland. In January 2027 I start studying Business Information Technology at Lapland University of Applied Sciences.
 
-## 🚀 Featured projects
+## Projects
 
-### [Kivo](https://github.com/kumina-dev/kivo)
-A local-first productivity application built with **React Native, Expo, TypeScript, and SQLite**.
+### [browser](https://github.com/kumina-dev/browser)
+A lightweight Windows browser with its own UI on top of WebView2. Tabs live in the title bar, ads are blocked at the network and page level with adblock-rust, and new versions install themselves through the built-in updater. Rust owns the tab state, and every tab is its own WebView2 instance. Installers are in [browser-releases](https://github.com/kumina-dev/browser-releases/releases/latest).
+ 
+`Rust` `Tauri 2` `Preact` `TypeScript`
 
-Combines task management, recurring schedules, rewards, achievements, and portable backups without requiring an online account.
+### [kumishell](https://github.com/kumina-dev/kumishell)
+My own shell for Windows 11: a top bar, an autohiding dock and an interactive desktop with a clock, calendar, now playing, Linear issues and system stats. It includes Kumidoro, a pomodoro timer that never shows the time left and that Claude Code can control over MCP.
+ 
+`Rust` `Tauri 2` `Preact` `TypeScript`
 
-### [Kumina Labs](https://github.com/kumina-dev/kumina-labs)
-An independent web studio and product lab focused on personalized websites and software products.
+### [Kuiske](https://kuiske.me)
+An invite-only messaging app for my friends, live at [kuiske.me](https://kuiske.me). The code is private. It has direct messages, private groups, online status, typing indicators, reactions and profiles, all in real time. It runs on my own PC behind a Cloudflare Tunnel, with scripted deploys, rollbacks and daily backups.
+ 
+`Elixir` `Phoenix` `PostgreSQL` `Nuxt` `TypeScript`
 
-Built using **Next.js, React, TypeScript, Supabase, and Vercel**, with English and Finnish support.
+### [Rentwire](https://kumina-dev.itch.io/rentwire)
+A cozy isometric cyberpunk city-builder for PC, built on my own engine and UI. Every resident is simulated and has a name and a routine. Version 0.1.0 is out as a free playtest on [itch.io](https://kumina-dev.itch.io/rentwire). Rentwire is a working title, and the code is private.
+ 
+`C#` `.NET 10` `SDL3`
 
-### [Payment Surface](https://github.com/kumina-dev/payment-surface)
-A full-stack payment workflow project exploring hosted checkout, **Stripe integrations, webhook processing, PostgreSQL data modeling, and ledger records**.
+### [cf-image-mcp](https://github.com/kumina-dev/cf-image-mcp)
+An MCP server that lets Claude Code generate images on Cloudflare Workers AI's free tier.
+ 
+`TypeScript` `Node.js`
 
-## 🛠️ Technology
+## What I work with
+ 
+Rust, TypeScript, C#, Elixir · Tauri, Preact, Nuxt, Phoenix · PostgreSQL, Docker, Cloudflare · Windows
 
-**Languages:** TypeScript, JavaScript, Kotlin, Java, Go, PHP, SQL
-
-**Frontend:** React, Next.js, Tailwind CSS
-
-**Mobile:** React Native, Expo, Android
-
-**Backend & Data:** Node.js, PostgreSQL, SQLite, Prisma, Supabase
-
-**Tools & Infrastructure:** Git, Docker, Linux, GitHub Actions, Vercel
-
-## 💼 Opportunities
-
-I'm interested in software development opportunities, technical collaboration, and freelance projects involving web applications, integrations, automation, and practical software solutions.
-
-I value clear communication, maintainable code, and building software that solves real problems.
-
-## 📫 Contact
-
+## Contact
+ 
+I'm open to new opportunities and collaboration.
+ 
 - **Email:** ville.syrjala@protonmail.com
-- **GitHub:** [@kumina-dev](https://github.com/kumina-dev)
-- **Kumina Labs:** [Website](https://paper-kumina.vercel.app)
-
----
-
-> *“Vision without action is a dream.  
-> Action without vision is a nightmare.”*
+- **Website:** [kumina.vercel.app](https://kumina.vercel.app)
